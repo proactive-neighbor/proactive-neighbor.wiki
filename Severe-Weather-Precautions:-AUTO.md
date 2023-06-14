@@ -1,4 +1,5 @@
-* Auto email template (Tornado). 
+As part of our commitment to your safety, we want to provide you with important information regarding possible upcoming tornadoes in your location. It is crucial to be prepared and take necessary precautions to reduce potential damage to your vehicle. Here are some valuable tornado safety tips to safeguard your vehicle.
+
 * Park your vehicle in an open area away from trees, power lines and structures. 
 * Shelter vehicles
 * Close all windows and lock your vehicle to minimize damage from flying debris. 

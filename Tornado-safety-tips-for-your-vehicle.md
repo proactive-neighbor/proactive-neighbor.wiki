@@ -10,9 +10,6 @@ As part of our commitment to your safety, we want to provide you with important 
 * Check Brake/Or oil levels
 * Wheel Bearing failures
 * Defrosters that don’t work
-* You can consider snow tires.
-* Change your oil and antifreeze.
-* Fix your heater.
 * Inspect your battery
 
 
